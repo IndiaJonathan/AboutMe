@@ -15,7 +15,4 @@ Most of my production work is in **private repositories**. My activity graph inc
 - Game-like systems, bots, and LLM-driven content pipelines
 
 ## Public code
-I keep a few public repos pinned as representative samples. If you’re reviewing my profile for a role and want to see deeper work, I can share additional code privately.
-
-## Contact
-- Email: IndiaJonathan@gmail.com
+If you’re reviewing my profile for a role and want to see deeper work, I can share additional code privately.
